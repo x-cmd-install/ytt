@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 107 · **Merged PRs**: 365 · **Open PRs**: 16 · **Closed issues**: 401 · **Open issues**: 145 · **Commits**: 1352
+- **Releases**: 107 · **Merged PRs**: 365 · **Open PRs**: 17 · **Closed issues**: 401 · **Open issues**: 145 · **Commits**: 1352
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 1 | 5 | 0 | 0 | 1 |
-| last60d | 2026-09-30 | 2 | 7 | 6 | 1 | 0 | 11 |
-| 90d | 2026-08-31 | 3 | 11 | 7 | 1 | 1 | 18 |
-| last180d | 2026-06-02 | 4 | 19 | 10 | 3 | 1 | 28 |
-| 360d | 2025-12-04 | 11 | 32 | 13 | 5 | 3 | 42 |
-| last720d | 2024-12-09 | 15 | 45 | 13 | 14 | 4 | 105 |
+| 30d | 2026-10-31 | 1 | 1 | 6 | 0 | 0 | 1 |
+| last60d | 2026-10-01 | 2 | 7 | 7 | 1 | 0 | 11 |
+| 90d | 2026-09-01 | 3 | 11 | 8 | 1 | 1 | 18 |
+| last180d | 2026-06-03 | 4 | 19 | 11 | 3 | 1 | 28 |
+| 360d | 2025-12-05 | 11 | 32 | 14 | 5 | 3 | 42 |
+| last720d | 2024-12-10 | 15 | 45 | 14 | 14 | 4 | 105 |
 
 ## Release assets
 
@@ -80,16 +80,6 @@ Lowest-scoring checks:
 | [ytt-windows-amd64.exe](https://github.com/carvel-dev/ytt/releases/download/v0.56.0/ytt-windows-amd64.exe) | 18.5 MiB | `native/win/x64` |
 | [ytt-windows-arm64.exe](https://github.com/carvel-dev/ytt/releases/download/v0.56.0/ytt-windows-arm64.exe) | 17.0 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **56** distros on [repology.org](https://repology.org/project/ytt). **7** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `0.56.0` | ✅ latest |
-| Alpine edge | `0.52.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for ytt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ytt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -99,4 +89,4 @@ Install metadata for ytt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:40:00Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:08:05Z._
