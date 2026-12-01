@@ -14,11 +14,11 @@ x install ytt
 
 ## Code insight
 
-Total: **92,365** lines of code across **708** files in the top 5 languages.
+Total: **92,402** lines of code across **708** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 79,164 | 16,470 | 13,074 | 429 |
+| Go | 79,201 | 16,471 | 13,079 | 429 |
 | JavaScript | 8,226 | 1,024 | 1,059 | 2 |
 | Yaml | 4,264 | 1,141 | 693 | 263 |
 | Css | 478 | 50 | 68 | 2 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.56.0` (2026-11-16)
-- **Last commit**: 2026-11-12
+- **Last commit**: 2026-12-01
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 1,891 · **Forks**: 172 · **Open issues**: 546 · **Contributors**: 85
+- **Stars**: 1,891 · **Forks**: 173 · **Open issues**: 546 · **Contributors**: 87
 
 ## Totals (cumulative)
 
-- **Releases**: 107 · **Merged PRs**: 365 · **Open PRs**: 17 · **Closed issues**: 401 · **Open issues**: 145 · **Commits**: 1352
+- **Releases**: 107 · **Merged PRs**: 367 · **Open PRs**: 18 · **Closed issues**: 402 · **Open issues**: 144 · **Commits**: 1356
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 1 | 6 | 0 | 0 | 1 |
-| last60d | 2026-10-01 | 2 | 7 | 7 | 1 | 0 | 11 |
-| 90d | 2026-09-01 | 3 | 11 | 8 | 1 | 1 | 18 |
-| last180d | 2026-06-03 | 4 | 19 | 11 | 3 | 1 | 28 |
-| 360d | 2025-12-05 | 11 | 32 | 14 | 5 | 3 | 42 |
-| last720d | 2024-12-10 | 15 | 45 | 14 | 14 | 4 | 105 |
+| 30d | 2026-11-01 | 1 | 3 | 7 | 0 | 0 | 3 |
+| last60d | 2026-10-02 | 2 | 9 | 8 | 1 | 0 | 13 |
+| 90d | 2026-09-02 | 3 | 13 | 9 | 1 | 1 | 20 |
+| last180d | 2026-06-04 | 4 | 20 | 12 | 3 | 1 | 30 |
+| 360d | 2025-12-06 | 11 | 34 | 15 | 5 | 3 | 44 |
+| last720d | 2024-12-11 | 15 | 47 | 15 | 14 | 4 | 109 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for ytt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:08:05Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:16:12Z._
