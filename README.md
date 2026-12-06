@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 4 | 6 | 0 | 0 | 4 |
-| last60d | 2026-10-06 | 2 | 10 | 7 | 1 | 0 | 14 |
-| 90d | 2026-09-06 | 3 | 14 | 8 | 1 | 0 | 21 |
-| last180d | 2026-06-08 | 4 | 20 | 12 | 3 | 1 | 31 |
-| 360d | 2025-12-10 | 11 | 35 | 15 | 5 | 3 | 45 |
-| last720d | 2024-12-15 | 14 | 48 | 15 | 14 | 4 | 110 |
+| 30d | 2026-11-06 | 1 | 4 | 6 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 2 | 10 | 7 | 1 | 0 | 0 |
+| 90d | 2026-09-07 | 3 | 13 | 8 | 1 | 0 | 0 |
+| last180d | 2026-06-09 | 4 | 20 | 12 | 3 | 1 | 0 |
+| 360d | 2025-12-11 | 11 | 35 | 14 | 5 | 3 | 0 |
+| last720d | 2024-12-16 | 14 | 48 | 15 | 14 | 4 | 110 |
 
 ## Release assets
 
@@ -80,6 +80,16 @@ Lowest-scoring checks:
 | [ytt-windows-amd64.exe](https://github.com/carvel-dev/ytt/releases/download/v0.56.0/ytt-windows-amd64.exe) | 18.5 MiB | `native/win/x64` |
 | [ytt-windows-arm64.exe](https://github.com/carvel-dev/ytt/releases/download/v0.56.0/ytt-windows-arm64.exe) | 17.0 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **57** distros on [repology.org](https://repology.org/project/ytt). **7** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.56.0` | ✅ latest |
+| Nix unstable | `0.56.0` | ✅ latest |
+| Alpine edge | `0.52.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for ytt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ytt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -89,4 +99,4 @@ Install metadata for ytt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:24:39Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:12:31Z._
