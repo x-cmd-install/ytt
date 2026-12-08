@@ -14,11 +14,11 @@ x install ytt
 
 ## Code insight
 
-Total: **92,504** lines of code across **708** files in the top 5 languages.
+Total: **92,617** lines of code across **708** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 79,303 | 16,501 | 13,103 | 429 |
+| Go | 79,416 | 16,496 | 13,053 | 429 |
 | JavaScript | 8,226 | 1,024 | 1,059 | 2 |
 | Yaml | 4,264 | 1,141 | 693 | 263 |
 | Css | 478 | 50 | 68 | 2 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.56.0` (2026-11-16)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-06
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 1,889 · **Forks**: 174 · **Open issues**: 546 · **Contributors**: 87
+- **Stars**: 1,890 · **Forks**: 174 · **Open issues**: 546 · **Contributors**: 88
 
 ## Totals (cumulative)
 
-- **Releases**: 107 · **Merged PRs**: 368 · **Open PRs**: 18 · **Closed issues**: 403 · **Open issues**: 143 · **Commits**: 1358
+- **Releases**: 107 · **Merged PRs**: 369 · **Open PRs**: 18 · **Closed issues**: 404 · **Open issues**: 142 · **Commits**: 1361
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 4 | 6 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 2 | 10 | 7 | 1 | 0 | 0 |
-| 90d | 2026-09-07 | 3 | 13 | 8 | 1 | 0 | 0 |
-| last180d | 2026-06-09 | 4 | 20 | 12 | 3 | 1 | 0 |
-| 360d | 2025-12-11 | 11 | 35 | 14 | 5 | 3 | 0 |
-| last720d | 2024-12-16 | 14 | 48 | 15 | 14 | 4 | 110 |
+| 30d | 2026-11-08 | 1 | 5 | 6 | 0 | 0 | 5 |
+| last60d | 2026-10-09 | 2 | 10 | 7 | 1 | 0 | 13 |
+| 90d | 2026-09-09 | 3 | 14 | 8 | 1 | 0 | 22 |
+| last180d | 2026-06-11 | 4 | 21 | 12 | 3 | 1 | 33 |
+| 360d | 2025-12-13 | 11 | 36 | 14 | 5 | 3 | 47 |
+| last720d | 2024-12-18 | 14 | 49 | 15 | 14 | 4 | 113 |
 
 ## Release assets
 
@@ -80,16 +80,6 @@ Lowest-scoring checks:
 | [ytt-windows-amd64.exe](https://github.com/carvel-dev/ytt/releases/download/v0.56.0/ytt-windows-amd64.exe) | 18.5 MiB | `native/win/x64` |
 | [ytt-windows-arm64.exe](https://github.com/carvel-dev/ytt/releases/download/v0.56.0/ytt-windows-arm64.exe) | 17.0 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **57** distros on [repology.org](https://repology.org/project/ytt). **7** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.56.0` | ✅ latest |
-| Nix unstable | `0.56.0` | ✅ latest |
-| Alpine edge | `0.52.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for ytt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ytt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -99,4 +89,4 @@ Install metadata for ytt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:12:31Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:16:54Z._
