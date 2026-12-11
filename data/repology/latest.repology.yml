@@ -1,108 +1,21 @@
-- repo: wakemeops
-  subrepo: devops
-  binname: carvel-ytt
-  visiblename: carvel-ytt
-  version: 0.55.2
-  origversion: 0.55.2-1~ops2deb
-  status: legacy
+- repo: aur
+  srcname: ytt-bin
+  binname: ytt-bin
+  visiblename: ytt-bin
+  version: 0.56.0
+  origversion: 0.56.0-1
+  status: newest
+  summary: YAML templating tool that works on YAML structure instead of text
   maintainers:
-    - ops2deb@upciti.com
+    - zebradil@aur
+  licenses:
+    - Apache-2.0
 - repo: wakemeops
   subrepo: devops
   binname: carvel-ytt
   visiblename: carvel-ytt
-  version: 0.55.1
-  origversion: 0.55.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: carvel-ytt
-  visiblename: carvel-ytt
-  version: 0.55.0
-  origversion: 0.55.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: carvel-ytt
-  visiblename: carvel-ytt
-  version: 0.43.0
-  origversion: 0.43.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: carvel-ytt
-  visiblename: carvel-ytt
-  version: 0.42.0
-  origversion: 0.42.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: carvel-ytt
-  visiblename: carvel-ytt
-  version: 0.41.1
-  origversion: 0.41.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: carvel-ytt
-  visiblename: carvel-ytt
-  version: 0.41.0
-  origversion: 0.41.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: carvel-ytt
-  visiblename: carvel-ytt
-  version: 0.40.1
-  origversion: 0.40.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: carvel-ytt
-  visiblename: carvel-ytt
-  version: 0.40.0
-  origversion: 0.40.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: carvel-ytt
-  visiblename: carvel-ytt
-  version: 0.39.0
-  origversion: 0.39.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: carvel-ytt
-  visiblename: carvel-ytt
-  version: 0.37.1
-  origversion: 0.37.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: carvel-ytt
-  visiblename: carvel-ytt
-  version: 0.55.3
-  origversion: 0.55.3-1~ops2deb
+  version: 0.52.1
+  origversion: 0.52.1-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -133,18 +46,6 @@
   licenses:
     - Apache-2.0
 - repo: aur
-  srcname: ytt-bin
-  binname: ytt-bin
-  visiblename: ytt-bin
-  version: 0.56.0
-  origversion: 0.56.0-1
-  status: newest
-  summary: YAML templating tool that works on YAML structure instead of text
-  maintainers:
-    - zebradil@aur
-  licenses:
-    - Apache-2.0
-- repo: aur
   srcname: ytt-git
   binname: ytt-git
   visiblename: ytt-git
@@ -168,7 +69,7 @@
   binname: ytt
   visiblename: textproc/ytt
   version: 0.56.0
-  origversion: null
+  origversion: 0.56.0_1
   status: newest
   summary: YAML templating tool that works on YAML structure instead of text
   maintainers:
@@ -306,9 +207,54 @@
   subrepo: devops
   binname: carvel-ytt
   visiblename: carvel-ytt
+  version: 0.56.0
+  origversion: 0.56.0-1~ops2deb
+  status: newest
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: carvel-ytt
+  visiblename: carvel-ytt
   version: 0.55.4
   origversion: 0.55.4-1~ops2deb
-  status: outdated
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: carvel-ytt
+  visiblename: carvel-ytt
+  version: 0.55.3
+  origversion: 0.55.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: carvel-ytt
+  visiblename: carvel-ytt
+  version: 0.55.2
+  origversion: 0.55.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: carvel-ytt
+  visiblename: carvel-ytt
+  version: 0.55.1
+  origversion: 0.55.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: carvel-ytt
+  visiblename: carvel-ytt
+  version: 0.55.0
+  origversion: 0.55.0-1~ops2deb
+  status: legacy
   maintainers:
     - ops2deb@upciti.com
 - repo: wakemeops
@@ -353,15 +299,6 @@
   visiblename: carvel-ytt
   version: 0.52.2
   origversion: 0.52.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: carvel-ytt
-  visiblename: carvel-ytt
-  version: 0.52.1
-  origversion: 0.52.1-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -551,6 +488,78 @@
   visiblename: carvel-ytt
   version: 0.44.0
   origversion: 0.44.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: carvel-ytt
+  visiblename: carvel-ytt
+  version: 0.43.0
+  origversion: 0.43.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: carvel-ytt
+  visiblename: carvel-ytt
+  version: 0.42.0
+  origversion: 0.42.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: carvel-ytt
+  visiblename: carvel-ytt
+  version: 0.41.1
+  origversion: 0.41.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: carvel-ytt
+  visiblename: carvel-ytt
+  version: 0.41.0
+  origversion: 0.41.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: carvel-ytt
+  visiblename: carvel-ytt
+  version: 0.40.1
+  origversion: 0.40.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: carvel-ytt
+  visiblename: carvel-ytt
+  version: 0.40.0
+  origversion: 0.40.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: carvel-ytt
+  visiblename: carvel-ytt
+  version: 0.39.0
+  origversion: 0.39.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: carvel-ytt
+  visiblename: carvel-ytt
+  version: 0.37.1
+  origversion: 0.37.1-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
