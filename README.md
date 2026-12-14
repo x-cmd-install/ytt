@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 4 | 7 | 0 | 0 | 3 |
-| last60d | 2026-10-14 | 2 | 10 | 8 | 0 | 0 | 7 |
-| 90d | 2026-09-14 | 3 | 14 | 9 | 1 | 0 | 21 |
-| last180d | 2026-06-16 | 4 | 21 | 13 | 3 | 1 | 33 |
-| 360d | 2025-12-18 | 10 | 35 | 15 | 5 | 3 | 47 |
-| last720d | 2024-12-23 | 14 | 49 | 16 | 14 | 4 | 113 |
+| 30d | 2026-11-14 | 1 | 4 | 7 | 0 | 0 | 3 |
+| last60d | 2026-10-15 | 2 | 8 | 8 | 0 | 0 | 7 |
+| 90d | 2026-09-15 | 3 | 14 | 9 | 1 | 0 | 21 |
+| last180d | 2026-06-17 | 4 | 21 | 13 | 3 | 1 | 33 |
+| 360d | 2025-12-19 | 10 | 35 | 15 | 5 | 3 | 47 |
+| last720d | 2024-12-24 | 14 | 49 | 16 | 14 | 4 | 113 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for ytt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:49:44Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:01:46Z._
