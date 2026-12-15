@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,890 · **Forks**: 174 · **Open issues**: 546 · **Contributors**: 88
+- **Stars**: 1,890 · **Forks**: 175 · **Open issues**: 546 · **Contributors**: 88
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 4 | 7 | 0 | 0 | 3 |
-| last60d | 2026-10-15 | 2 | 8 | 8 | 0 | 0 | 7 |
-| 90d | 2026-09-15 | 3 | 14 | 9 | 1 | 0 | 21 |
-| last180d | 2026-06-17 | 4 | 21 | 13 | 3 | 1 | 33 |
-| 360d | 2025-12-19 | 10 | 35 | 15 | 5 | 3 | 47 |
-| last720d | 2024-12-24 | 14 | 49 | 16 | 14 | 4 | 113 |
+| 30d | 2026-11-15 | 1 | 4 | 7 | 0 | 0 | 3 |
+| last60d | 2026-10-16 | 2 | 7 | 8 | 0 | 0 | 7 |
+| 90d | 2026-09-16 | 3 | 14 | 9 | 1 | 0 | 21 |
+| last180d | 2026-06-18 | 4 | 21 | 13 | 3 | 1 | 33 |
+| 360d | 2025-12-20 | 10 | 35 | 15 | 5 | 3 | 47 |
+| last720d | 2024-12-25 | 14 | 49 | 16 | 14 | 4 | 113 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for ytt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:01:46Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:20:09Z._
