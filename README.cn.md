@@ -58,12 +58,12 @@ x install ytt
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 6 | 7 | 0 | 0 | 12 |
-| last60d | 2026-11-02 | 1 | 11 | 12 | 0 | 0 | 17 |
-| 90d | 2026-10-03 | 2 | 17 | 13 | 1 | 0 | 28 |
-| last180d | 2026-07-05 | 4 | 27 | 18 | 3 | 1 | 44 |
-| 360d | 2026-01-06 | 10 | 41 | 20 | 5 | 3 | 58 |
-| last720d | 2025-01-11 | 14 | 55 | 21 | 13 | 4 | 130 |
+| 30d | 2026-12-03 | 0 | 6 | 7 | 0 | 0 | 12 |
+| last60d | 2026-11-03 | 1 | 11 | 12 | 0 | 0 | 17 |
+| 90d | 2026-10-04 | 2 | 17 | 13 | 1 | 0 | 28 |
+| last180d | 2026-07-06 | 4 | 27 | 18 | 3 | 1 | 44 |
+| 360d | 2026-01-07 | 10 | 41 | 20 | 5 | 3 | 58 |
+| last720d | 2025-01-12 | 14 | 55 | 21 | 13 | 4 | 130 |
 
 ## Release 资产
 
@@ -80,6 +80,16 @@ x install ytt
 | [ytt-windows-amd64.exe](https://github.com/carvel-dev/ytt/releases/download/v0.56.0/ytt-windows-amd64.exe) | 18.5 MiB | `native/win/x64` |
 | [ytt-windows-arm64.exe](https://github.com/carvel-dev/ytt/releases/download/v0.56.0/ytt-windows-arm64.exe) | 17.0 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/ytt) 上共有 **61** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**8** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `0.56.0` | ✅ latest |
+| Alpine edge | `0.52.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 ytt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `ytt` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -89,4 +99,4 @@ ytt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:42:17Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T06:59:56Z._
