@@ -1,24 +1,17 @@
-- repo: aur
-  srcname: ytt-bin
-  binname: ytt-bin
-  visiblename: ytt-bin
+- repo: homebrew
+  srcname: ytt
+  visiblename: ytt
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: YAML templating tool that works on YAML structure instead of text
+- repo: homebrew
+  srcname: ytt
+  visiblename: ytt
   version: 0.56.0
-  origversion: 0.56.0-1
+  origversion: null
   status: newest
   summary: YAML templating tool that works on YAML structure instead of text
-  maintainers:
-    - zebradil@aur
-  licenses:
-    - Apache-2.0
-- repo: wakemeops
-  subrepo: devops
-  binname: carvel-ytt
-  visiblename: carvel-ytt
-  version: 0.52.1
-  origversion: 0.52.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: alpine_edge
   subrepo: testing
   srcname: ytt
@@ -42,6 +35,18 @@
   summary: YAML templating tool that works on YAML structure instead of text
   maintainers:
     - gtsiam@aur
+    - zebradil@aur
+  licenses:
+    - Apache-2.0
+- repo: aur
+  srcname: ytt-bin
+  binname: ytt-bin
+  visiblename: ytt-bin
+  version: 0.56.0
+  origversion: 0.56.0-1
+  status: newest
+  summary: YAML templating tool that works on YAML structure instead of text
+  maintainers:
     - zebradil@aur
   licenses:
     - Apache-2.0
@@ -76,20 +81,6 @@
     - yuri@freebsd.org
   categories:
     - textproc
-- repo: homebrew
-  srcname: ytt
-  visiblename: ytt
-  version: 0.56.0
-  origversion: null
-  status: newest
-  summary: YAML templating tool that works on YAML structure instead of text
-- repo: homebrew
-  srcname: ytt
-  visiblename: ytt
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: YAML templating tool that works on YAML structure instead of text
 - repo: macports
   srcname: textproc/ytt
   binname: ytt
@@ -203,6 +194,43 @@
   status: newest
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: ytt
+  binname: ytt
+  visiblename: ytt
+  version: 0.56.0
+  origversion: 0.56.0-1
+  status: newest
+  summary: YAML templating tool that works on YAML structure instead of text
+  maintainers:
+    - gtsiam@aur
+    - zebradil@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: ytt-bin
+  binname: ytt-bin
+  visiblename: ytt-bin
+  version: 0.56.0
+  origversion: 0.56.0-1
+  status: newest
+  summary: YAML templating tool that works on YAML structure instead of text
+  maintainers:
+    - zebradil@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: ytt-git
+  binname: ytt-git
+  visiblename: ytt-git
+  version: r1176.292f57d
+  origversion: r1176.292f57d-1
+  status: rolling
+  summary: YAML templating tool that works on YAML structure instead of text
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - Apache
 - repo: wakemeops
   subrepo: devops
   binname: carvel-ytt
@@ -299,6 +327,15 @@
   visiblename: carvel-ytt
   version: 0.52.2
   origversion: 0.52.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: carvel-ytt
+  visiblename: carvel-ytt
+  version: 0.52.1
+  origversion: 0.52.1-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
